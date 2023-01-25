@@ -1,0 +1,27 @@
+
+:root {
+  --color-brand-primary: #008009;
+  --color-main-text: #632f3c;
+  --color-background-button: #008009;
+  --color-button: #ffffff;
+  --color-border-card: #cccccc;
+  --color-focus-button: #26ff26;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  position: relative;
+  font-weight: normal;
+}
+
+body {
+  min-height: 100vh;
+  transition: color 0.5s, background-color 0.5s;
+  font-family: 'Founders Bold', 'Inter', Helvetica, Arial, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
